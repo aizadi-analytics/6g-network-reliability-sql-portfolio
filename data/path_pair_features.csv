@@ -1,0 +1,4 @@
+primary_path_id,candidate_path_id,shared_link_count,dependent_node_count,shared_links,dependent_nodes
+P1,P2,0,2,,d|s
+P1,P3,1,2,e4,s|v3
+P1,P4,0,2,,d|s

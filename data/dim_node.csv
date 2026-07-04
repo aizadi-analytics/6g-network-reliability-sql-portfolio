@@ -1,0 +1,11 @@
+node_id,node_label,node_type,region,latitude,longitude
+s,Source,source,Oulu,65.0121,25.4651
+v1,Relay 1,relay,Oulu,65.013,25.47
+v2,Relay 2,relay,Oulu,65.015,25.475
+v3,Relay 3,relay,Oulu,65.017,25.482
+v4,Relay 4,relay,Oulu,65.008,25.471
+v5,Relay 5,relay,Oulu,65.011,25.4745
+v6,Relay 6,relay,Oulu,65.0095,25.478
+v7,Relay 7,relay,Oulu,65.0115,25.485
+v8,Relay 8,relay,Oulu,65.007,25.484
+d,Destination,destination,Oulu,65.0125,25.492

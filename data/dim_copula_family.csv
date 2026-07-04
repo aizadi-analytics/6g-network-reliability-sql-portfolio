@@ -1,0 +1,6 @@
+copula_family_id,copula_name,tail_dependence_type,description
+1,Independent,none,Benchmark with no node-induced dependence
+2,Gaussian,symmetric_no_tail,Symmetric dependence without tail dependence
+3,Clayton,lower_tail,Lower-tail dependence: simultaneous low-SNR events
+4,Student-t,symmetric_tail,Symmetric tail dependence
+5,Gumbel,upper_tail,Upper-tail dependence

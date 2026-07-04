@@ -1,0 +1,16 @@
+path_id,link_id,hop_order
+P1,e1,1
+P1,e2,2
+P1,e3,3
+P1,e4,4
+P2,e5,1
+P2,e6,2
+P2,e7,3
+P3,e8,1
+P3,e9,2
+P3,e13,3
+P3,e4,4
+P4,e8,1
+P4,e10,2
+P4,e11,3
+P4,e12,4

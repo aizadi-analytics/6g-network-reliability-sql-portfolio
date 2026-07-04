@@ -1,0 +1,7 @@
+scenario_id,scenario_name,copula_family_id,kendall_tau,shared_link_outage_prob,notes
+1,independent_baseline,1,0.0,0.005,Node-independent baseline
+2,gaussian_tau_030,2,0.3,0.01,Moderate symmetric dependence
+3,clayton_tau_030,3,0.3,0.015,Moderate lower-tail dependence
+4,clayton_tau_060,3,0.6,0.03,Strong lower-tail dependence
+5,student_t_tau_050,4,0.5,0.02,Symmetric tail dependence
+6,gumbel_tau_050,5,0.5,0.01,Upper-tail dependence

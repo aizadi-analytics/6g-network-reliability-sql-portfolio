@@ -1,0 +1,5 @@
+path_id,path_name,path_role
+P1,Primary route: s-v1-v2-v3-d,primary
+P2,Backup A: edge-disjoint route,backup
+P3,Backup B: shared final link with primary,backup
+P4,Backup C: alternative v5-v6-v7 route,backup
